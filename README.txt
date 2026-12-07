@@ -1,0 +1,2 @@
+Run & Recover — versie 1
+Open index.html voor een lokale preview. Voor installatie als PWA: publiceer alle bestanden samen op een HTTPS statische host, of test via localhost (python -m http.server 8000). Open de HTTPS URL in Chrome op Android en kies Installeren of Toevoegen aan startscherm. Geen server, AI API of notificaties inbegrepen. Data wordt lokaal opgeslagen per browser en origin. Export is beschikbaar; import nog niet. Timer kan op de achtergrond vertraagd worden, geen gegarandeerde geluidssignalen. Dit is geen medische toepassing of vrijgave om te trainen.
